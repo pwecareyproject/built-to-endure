@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Built to Endure — Robotics Research Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <a href="#room-manifesto" class="masthead__brand">
+      <span class="masthead__title">Built to Endure</span>
+    </a>
+    <nav class="masthead__nav" aria-label="Exhibition Sections">
+      <a class="masthead__link is-active" href="#room-manifesto" data-room="room-manifesto">Manifesto</a>
+      <a class="masthead__link" href="#room-gallery" data-room="room-gallery">Gallery</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="room-manifesto" class="hero-shell" data-section>
+      <div class="hero-sticky">
+        <div class="hero-canvas-wrap" aria-hidden="true">
+          <canvas id="scene-canvas"></canvas>
+        </div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              In an age of flooded conferences,<br />
+              <em>good robotics research</em> is built to be rebuilt.
+            </h1>
+            <p class="hero-thesis">
+              With tens of thousands of submissions and AI-assisted reviewing, squeezing +0.6%
+              out of a closed benchmark no longer defines scientific contribution. The works that
+              actually shape robotics are
+              <button type="button" class="term-trigger" data-term="open-source" aria-expanded="false">open-source</button>,
+              <button type="button" class="term-trigger" data-term="reproducible" aria-expanded="false">reproducible</button>,
+              and
+              <button type="button" class="term-trigger" data-term="adopted" aria-expanded="false">adopted</button>
+              by real labs.
+            </p>
+
+            <div class="term-definition-card" id="term-definition-card" hidden aria-live="polite">
+              <div class="term-definition-card__head">
+                <strong id="term-definition-title"></strong>
+                <button type="button" class="term-definition-card__close" id="term-definition-close" aria-label="Close definition">×</button>
+              </div>
+              <p id="term-definition-body"></p>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#room-gallery" class="btn btn--primary">Enter the Gallery →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="room-gallery" class="room" data-section>
+      <div class="room-header">
+        <h2 class="room-title">Works Standing the Test of Community</h2>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </section>
+  </main>
+
+  <div class="dossier-backdrop" id="dossier-backdrop" aria-hidden="true">
+    <article
+      class="dossier-panel"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="dossier-title"
+      id="dossier-panel"
+    >
+      <div class="dossier-topbar">
+        <span class="dossier-kicker" id="dossier-plate">PLATE 01</span>
+        <button type="button" class="dossier-close" id="dossier-close">Close</button>
+      </div>
+      <div id="dossier-body"></div>
+    </article>
+  </div>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <span>Built to Endure · <a href="https://github.com/pwecareyproject" target="_blank" rel="noopener noreferrer">pwecareyproject</a></span>
+      <span>2026</span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
