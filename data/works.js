@@ -15,7 +15,7 @@ export const TERM_DEFINITIONS = {
   },
   reproducible: {
     term: 'Reproducible',
-    definition: '[Define what reproducible means in practice here — e.g., runnable setup, documented dependencies, and verifiable results.]',
+    definition: 'Each paper’s claims should stand the test of end-to-end reproducibility, which is to say, if other researchers are given the same compute and hardware resources, they should be able to reproduce your results precisely end-to-end. For projects that might be infeasible (cost, time, compute, etc.) to reproduce fully, the authors should be responsible for demonstrating their project publicly, and there are great venues such as demonstration tracks at conferences to do so. A great metric for reproducibility is star count on the project GitHub, or citation count in Google Scholar.',
   },
   adopted: {
     term: 'Adopted',
