@@ -14,7 +14,7 @@
 </head>
 <body>
   <header class="masthead">
-    <a href="#room-manifesto" class="masthead__brand">
+    <a href="#room-opening" class="masthead__brand">
       <span class="masthead__title">Built to Endure</span>
     </a>
     <nav class="masthead__nav" aria-label="Exhibition Sections">
@@ -24,7 +24,7 @@
   </header>
 
   <main>
-    <section id="room-manifesto" class="hero-shell" data-section>
+    <section id="room-opening" class="hero-shell">
       <div class="hero-sticky">
         <div class="hero-canvas-wrap" aria-hidden="true">
           <canvas id="scene-canvas"></canvas>
@@ -37,29 +37,45 @@
               In an age of flooded conferences,<br />
               <em>good robotics research</em> is built to be rebuilt.
             </h1>
-            <p class="hero-thesis">
-              With tens of thousands of submissions and AI-assisted reviewing, squeezing +0.6%
-              out of a closed benchmark no longer defines scientific contribution. The works that
-              actually shape robotics are
-              <button type="button" class="term-trigger" data-term="open-source" aria-expanded="false">open-source</button>,
-              <button type="button" class="term-trigger" data-term="reproducible" aria-expanded="false">reproducible</button>,
-              and
-              <button type="button" class="term-trigger" data-term="adopted" aria-expanded="false">adopted</button>
-              by real labs.
-            </p>
-
-            <div class="term-definition-card" id="term-definition-card" hidden aria-live="polite">
-              <div class="term-definition-card__head">
-                <strong id="term-definition-title"></strong>
-                <button type="button" class="term-definition-card__close" id="term-definition-close" aria-label="Close definition">×</button>
-              </div>
-              <p id="term-definition-body"></p>
-            </div>
-
             <div class="hero-actions">
-              <a href="#room-gallery" class="btn btn--primary">Enter the Gallery →</a>
+              <a href="#room-manifesto" class="btn btn--primary">Read Manifesto ↓</a>
+              <a href="#room-gallery" class="btn btn--ghost">Enter the Gallery →</a>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="room-manifesto" class="manifesto-section" data-section>
+      <div class="manifesto-inner">
+        <h2 class="manifesto-heading">Manifesto</h2>
+        <div class="manifesto-body">
+          <p class="manifesto-lead">
+            Robotics research in 2026 is confusing. The once-thought impenetrable fortress of general physical intelligence is cracking under agentic systems already sweeping through coding, science, and vision. Scale foundation models with enough data and the right recipe, and robotics starts to look like a subset of general intelligence.
+          </p>
+          <p>
+            If scaling and generalization is the answer, then what even was the question for robotics research? Six years ago, much of the community gathered around control, embedded systems, and occasional breakthroughs in deep learning methods. Much of these methods were incremental by today’s standards, but many laid the hardware and algorithmic foundations modern robotics research runs on. Yes, we might be seeing signs that physical AGI comes from scaling LLMs, and yes, models like GPT-Astra and Fable-5.2 are saturating our robotics benchmarks, but individual academic labs cannot out-pace frontier research with their scarce compute and talent. Yet in 2026, we've seen many attempts from academic labs to “scale with the frontier”, publishing works that benchmark, distill, or utilize directly the newest black-box models, only for these works to become irrelevant within the next cycle of model releases. What meaningful addition do the benchmark breaking performances of these works bring to the robotics community? Equivalently, with accelerated discovery and verification assisted by coding agents, we see a mass influx of works that simply nudge benchmark scores. If the quality and timeliness of these works are largely dependent on the agents that create them, are they not just a proxy for measuring the pace of frontier coding agents?
+          </p>
+          <p>
+            We argue that in the 2026 research landscape, a robotics paper's value should no longer be its leaderboard score—it is whether it gives the field something real to build on: hardware, tooling, and methods that are
+            <button type="button" class="term-trigger" data-term="open-source" aria-expanded="false">open-source</button>,
+            <button type="button" class="term-trigger" data-term="reproducible" aria-expanded="false">reproducible</button>,
+            and
+            <button type="button" class="term-trigger" data-term="adopted" aria-expanded="false">adopted</button>
+            by real labs. Real-robot demonstrations of new methods should be the minimal expectation for works released in 2026, and robotics conferences should turn from benchmark-maxxing playgrounds to demonstration-focused venues where there is focus on adoption of the research.
+          </p>
+
+          <div class="term-definition-card" id="term-definition-card" hidden aria-live="polite">
+            <div class="term-definition-card__head">
+              <strong id="term-definition-title"></strong>
+              <button type="button" class="term-definition-card__close" id="term-definition-close" aria-label="Close definition">×</button>
+            </div>
+            <p id="term-definition-body"></p>
+          </div>
+
+          <p>
+            On this website, we provide 4 examples of time/community-tested robotics research projects, across axes of reproducibility, accessibility, and adoption rate.
+          </p>
         </div>
       </div>
     </section>

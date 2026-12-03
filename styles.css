@@ -249,6 +249,8 @@ button {
 
 .hero-actions {
   display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
   align-items: center;
 }
 
@@ -273,6 +275,68 @@ button {
 .btn--primary:hover {
   background: var(--accent-terracotta);
   border-color: var(--accent-terracotta);
+}
+
+.btn--ghost {
+  background: rgba(245, 242, 235, 0.82);
+  color: var(--ink-primary);
+}
+
+.btn--ghost:hover {
+  background: var(--ink-primary);
+  color: var(--bg-stone);
+}
+
+.manifesto-section {
+  position: relative;
+  z-index: 5;
+  background: var(--bg-stone);
+  border-bottom: 1px solid var(--rule-hairline);
+  padding: 6rem 2rem;
+}
+
+.manifesto-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(180px, 0.35fr) minmax(0, 1fr);
+  gap: 3rem;
+  align-items: start;
+}
+
+.manifesto-heading {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent-terracotta);
+  margin: 0.45rem 0 0;
+  position: sticky;
+  top: 5.5rem;
+}
+
+.manifesto-body {
+  max-width: 66ch;
+}
+
+.manifesto-body p {
+  font-size: 1.04rem;
+  line-height: 1.8;
+  color: var(--ink-secondary);
+  margin: 0 0 1.6rem;
+}
+
+.manifesto-body p:last-child {
+  margin-bottom: 0;
+}
+
+.manifesto-body .manifesto-lead {
+  font-family: var(--font-serif);
+  font-size: clamp(1.55rem, 2.3vw, 1.95rem);
+  line-height: 1.35;
+  color: var(--ink-primary);
+  margin-bottom: 2rem;
 }
 
 .room {
@@ -692,8 +756,14 @@ button {
 }
 
 @media (max-width: 960px) {
+  .manifesto-inner,
   .gallery-grid {
     grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .manifesto-heading {
+    position: static;
   }
 }
 
