@@ -11,7 +11,7 @@ export const SCENIC_FRAMES = [
 export const TERM_DEFINITIONS = {
   'open-source': {
     term: 'Open-Source',
-    definition: '[Define what open-source means for robotics research here — e.g., code, weights, CAD/BOM, and permissive licensing.]',
+    definition: 'The system should be open source such that it is <strong>end to end reproducible</strong> (see <button type="button" class="term-inline-link" data-term="reproducible">reproducibility</button>). The model code should be open source. The model weights should be open source. The hardware design, if any, should be open source. The data used in training should be open source.',
   },
   reproducible: {
     term: 'Reproducible',

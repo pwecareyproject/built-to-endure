@@ -247,6 +247,26 @@ button {
   color: var(--ink-secondary);
 }
 
+.term-definition-card strong {
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+.term-inline-link {
+  appearance: none;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--accent-terracotta);
+  padding: 0;
+  font-size: inherit;
+  color: var(--accent-terracotta);
+}
+
+.term-inline-link:hover {
+  color: var(--ink-primary);
+  border-bottom-color: var(--ink-primary);
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;

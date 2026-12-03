@@ -20,6 +20,20 @@ function initTermDefinitions() {
     });
   }
 
+  function openTerm(key) {
+    const entry = TERM_DEFINITIONS[key];
+    if (!entry) return;
+    activeTerm = key;
+    titleEl.textContent = entry.term;
+    bodyEl.innerHTML = entry.definition;
+    card.hidden = false;
+    triggers.forEach((t) => {
+      const isCurrent = t.dataset.term === key;
+      t.classList.toggle('is-active', isCurrent);
+      t.setAttribute('aria-expanded', isCurrent ? 'true' : 'false');
+    });
+  }
+
   triggers.forEach((btn) => {
     btn.addEventListener('click', () => {
       const key = btn.dataset.term;
@@ -27,18 +41,13 @@ function initTermDefinitions() {
         closeCard();
         return;
       }
-      const entry = TERM_DEFINITIONS[key];
-      if (!entry) return;
-      activeTerm = key;
-      titleEl.textContent = entry.term;
-      bodyEl.textContent = entry.definition;
-      card.hidden = false;
-      triggers.forEach((t) => {
-        const isCurrent = t === btn;
-        t.classList.toggle('is-active', isCurrent);
-        t.setAttribute('aria-expanded', isCurrent ? 'true' : 'false');
-      });
+      openTerm(key);
     });
+  });
+
+  bodyEl.addEventListener('click', (e) => {
+    const link = e.target.closest('.term-inline-link');
+    if (link) openTerm(link.dataset.term);
   });
 
   closeBtn?.addEventListener('click', closeCard);
