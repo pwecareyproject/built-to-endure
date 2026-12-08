@@ -792,6 +792,7 @@ button {
 
 .x-post-grid {
   display: flex;
+  align-items: flex-start;
   gap: 0.9rem;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
@@ -800,54 +801,13 @@ button {
   scrollbar-color: var(--rule-strong) transparent;
 }
 
-.x-post-card {
-  flex: 0 0 300px;
+.x-embed-slot {
+  flex: 0 0 320px;
   scroll-snap-align: start;
-  display: flex;
-  flex-direction: column;
-  background: var(--bg-card);
-  border: 1px solid var(--rule-hairline);
-  padding: 1rem 1.15rem;
-  transition: border-color 0.2s ease;
 }
 
-.x-post-card:hover {
-  border-color: var(--ink-primary);
-}
-
-.x-post-card__head {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 0.75rem;
-  margin-bottom: 0.45rem;
-}
-
-.x-post-card__author {
-  font-weight: 600;
-  font-size: 0.9rem;
-  color: var(--ink-primary);
-  margin-right: 0.45rem;
-}
-
-.x-post-card__handle {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--ink-tertiary);
-}
-
-.x-post-card__mark {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--accent-terracotta);
-  flex-shrink: 0;
-}
-
-.x-post-card__text {
-  margin: 0;
-  font-size: 0.92rem;
-  line-height: 1.55;
-  color: var(--ink-secondary);
+.x-embed-slot .twitter-tweet {
+  margin: 0 !important;
 }
 
 .site-footer {

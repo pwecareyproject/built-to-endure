@@ -143,17 +143,15 @@ function openDossier(workId) {
           ${work.communityVoices
             .map((v) => {
               if (v.url) {
+                const embedUrl = v.url.replace('https://x.com/', 'https://twitter.com/');
                 return `
-                  <a class="x-post-card" href="${v.url}" target="_blank" rel="noopener noreferrer">
-                    <div class="x-post-card__head">
-                      <div>
-                        <span class="x-post-card__author">${v.author || ''}</span>
-                        <span class="x-post-card__handle">${v.handle || ''}</span>
-                      </div>
-                      <span class="x-post-card__mark">𝕏 ↗</span>
-                    </div>
-                    <p class="x-post-card__text">${v.quote}</p>
-                  </a>`;
+                  <div class="x-embed-slot">
+                    <blockquote class="twitter-tweet" data-dnt="true" data-conversation="none">
+                      <p lang="en" dir="ltr">${v.quote}</p>
+                      &mdash; ${v.author || ''} (${v.handle || ''})
+                      <a href="${embedUrl}">View on X</a>
+                    </blockquote>
+                  </div>`;
               }
               return `
                 <div class="voice-entry">
@@ -224,9 +222,14 @@ function openDossier(workId) {
       const track = body.querySelector('#x-post-grid');
       if (!track) return;
       const dir = Number(btn.dataset.xDir) || 1;
-      track.scrollBy({ left: dir * 320, behavior: 'smooth' });
+      track.scrollBy({ left: dir * 340, behavior: 'smooth' });
     });
   });
+
+  const embedTrack = body.querySelector('#x-post-grid');
+  if (embedTrack && window.twttr?.widgets?.load) {
+    window.twttr.widgets.load(embedTrack);
+  }
 
   backdrop.classList.add('is-open');
   backdrop.setAttribute('aria-hidden', 'false');
