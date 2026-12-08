@@ -81,7 +81,7 @@ function renderGallery() {
               <span class="stat-cell__value">${w.metrics.citationsLabel}</span>
             </div>
             <div>
-              <span class="stat-cell__label">Reproductions</span>
+              <span class="stat-cell__label">Forks</span>
               <span class="stat-cell__value">${w.metrics.reproductionsLabel}</span>
             </div>
           </div>
@@ -132,16 +132,37 @@ function openDossier(workId) {
     work.communityVoices && work.communityVoices.length > 0
       ? `
       <div class="dossier-section">
-        <h4>Community Reception</h4>
-        ${work.communityVoices
-          .map(
-            (v) => `
-          <div class="voice-entry">
-            <blockquote>“${v.quote}”</blockquote>
-            <cite>— ${v.source}</cite>
-          </div>`
-          )
-          .join('')}
+        <div class="x-gallery-header">
+          <h4>Community Reception</h4>
+          <div class="x-gallery-nav">
+            <button type="button" class="x-gallery-btn" data-x-dir="-1" aria-label="Previous posts">←</button>
+            <button type="button" class="x-gallery-btn" data-x-dir="1" aria-label="Next posts">→</button>
+          </div>
+        </div>
+        <div class="x-post-grid" id="x-post-grid">
+          ${work.communityVoices
+            .map((v) => {
+              if (v.url) {
+                return `
+                  <a class="x-post-card" href="${v.url}" target="_blank" rel="noopener noreferrer">
+                    <div class="x-post-card__head">
+                      <div>
+                        <span class="x-post-card__author">${v.author || ''}</span>
+                        <span class="x-post-card__handle">${v.handle || ''}</span>
+                      </div>
+                      <span class="x-post-card__mark">𝕏 ↗</span>
+                    </div>
+                    <p class="x-post-card__text">${v.quote}</p>
+                  </a>`;
+              }
+              return `
+                <div class="voice-entry">
+                  <blockquote>“${v.quote}”</blockquote>
+                  <cite>— ${v.source || ''}</cite>
+                </div>`;
+            })
+            .join('')}
+        </div>
       </div>`
       : '';
 
@@ -197,6 +218,15 @@ function openDossier(workId) {
 
     ${voicesSection}
   `;
+
+  body.querySelectorAll('.x-gallery-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const track = body.querySelector('#x-post-grid');
+      if (!track) return;
+      const dir = Number(btn.dataset.xDir) || 1;
+      track.scrollBy({ left: dir * 320, behavior: 'smooth' });
+    });
+  });
 
   backdrop.classList.add('is-open');
   backdrop.setAttribute('aria-hidden', 'false');

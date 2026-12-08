@@ -28,7 +28,7 @@ export const CURATED_WORKS = [
     "id": "opentac",
     "plate": "PLATE 01",
     "title": "OpenTac",
-    "subtitle": "An Open Ecosystem for Customizable, Scalable, and Transferable 3D Tactile Sensing. Also proudly a JHU paper.",
+    "subtitle": "OpenTac is an  open ecosystem for customizable, scalable, and transferable 3D tactile sensing. (Proudly a JHU paper)",
     "year": 2026,
     "venue": "arXiv / Open Hardware Ecosystem",
     "institution": "OpenTac Contributors",
@@ -48,12 +48,12 @@ export const CURATED_WORKS = [
       "Full Fabrication Files"
     ],
     "metrics": {
-      "stars": 840,
-      "starsLabel": "840+",
-      "citations": 18,
-      "citationsLabel": "18",
-      "reproductions": 14,
-      "reproductionsLabel": "14",
+      "stars": 111,
+      "starsLabel": "111",
+      "citations": 3,
+      "citationsLabel": "3",
+      "reproductions": 11,
+      "reproductionsLabel": "11",
       "enduranceScore": 94,
       "breakdown": {
         "reproducibility": 96,
@@ -63,9 +63,46 @@ export const CURATED_WORKS = [
         "longevityPotential": 95
       }
     },
-    "whyItEndures": "OpenTac is a project from JHU and MIT that is motivated by the paradigm of open-source and accessible hardware, in particular tactile sensing for robots. Tactile sensing is becoming increasingly popular in the robot learning community as people are starting to realize that we need to feed our networks more input modalities to achieve finer/faster/safer control. A downside of tactile",
+    "whyItEndures": "OpenTac is a project from JHU and MIT that is motivated by the paradigm of open-source and accessible hardware, in particular tactile sensing for robots. Tactile sensing is becoming increasingly popular in the robot learning community but has always been  incredibly difficult to integrate into existing projects due to high costs, large lead times on custom orders, and frequent quality-related failures. OpenTac addresses these problems as an open-source and low-cost hardware setup that takes as input your robot's morphology and directly outputs sensors that can be printed by cheap printed-circuit-board vendors and attached to one's robot. The sensor also does not compromise quality for price - the team behind OpenTac demoed their sensor at the 2026 Conference on Robot Learning  in front of live audience and also gave away free sensors for the community to try on their projects.",
     "benchmarkContrast": "",
-    "communityVoices": [],
+    "communityVoices": [
+      {
+        "author": "Zhengtong Xu",
+        "handle": "@XuZhengtong",
+        "url": "https://x.com/XuZhengtong/status/2113027251176395042",
+        "quote": "This is so cool!!! Can't wait to try it myself! I really believe that whole-body tactile sensing (e.g., across the entire hand) will be a key enabler of the next generation of manipulation and physical interaction paradigms!"
+      },
+      {
+        "author": "Eric Rosen",
+        "handle": "@_ericrosen",
+        "url": "https://x.com/_ericrosen/status/2113621771362402365",
+        "quote": "Making it easy to shape tactile sensors for arbitrary surface geometries is really important for making these kind of sensors as ubiquitous as cameras! Where you mount sensors plays a pivotal role in how useful they are for a robot. It is even more true for tactile sensors…"
+      },
+      {
+        "author": "Kelin Yu",
+        "handle": "@ColinYu14116982",
+        "url": "https://x.com/ColinYu14116982/status/2113046846419661196",
+        "quote": "Whole-body tactile skin with shear force is amazing! Can't wait to try this!"
+      },
+      {
+        "author": "Boris Belousov",
+        "handle": "@_bbelousov",
+        "url": "https://x.com/_bbelousov/status/2113444545773892003",
+        "quote": "Touch sensing for any part of the robot, not just the fingertips. OpenTac designs a tactile skin from a 2D outline or a 3D model and gives you the PCB files plus 3D-printed bumps. They built and tested 31 designs this way. The interesting finding is shear. For plug insertion…"
+      },
+      {
+        "author": "Emerson S",
+        "handle": "@Em_Nomadic",
+        "url": "https://x.com/Em_Nomadic/status/2113105861782700502",
+        "quote": "We're getting better at teaching robots where things are. The next challenge is teaching them what to do when they make contact. Projects like OpenTac are helping make that feedback more accessible."
+      },
+      {
+        "author": "Yixuan Wang",
+        "handle": "@YXWangBot",
+        "url": "https://x.com/YXWangBot/status/2112979697772712240",
+        "quote": "Wow! This is quite awesome! The all in one tactile sensor with quite elegant design!"
+      }
+    ],
     "derivatives": [
       {
         "name": "OpenTac-CAD",
@@ -94,7 +131,7 @@ export const CURATED_WORKS = [
     "imageCaption": "Fig. 2.1 — Real-world Unitree G1 humanoid deployment in UC Berkeley’s eucalyptus grove (supermimic.github.io).",
     "tagline": "[Brief one-line summary to be added]",
     "links": {
-      "paper": "https://github.com/HybridRobotics/supermimic",
+      "paper": "https://arxiv.org/abs/2610.28480",
       "code": "https://github.com/HybridRobotics/supermimic",
       "website": "https://supermimic.github.io/"
     },
@@ -105,12 +142,12 @@ export const CURATED_WORKS = [
       "Sim-to-Real Humanoid"
     ],
     "metrics": {
-      "stars": 2100,
-      "starsLabel": "2.1k",
-      "citations": 42,
-      "citationsLabel": "42",
-      "reproductions": 28,
-      "reproductionsLabel": "28+",
+      "stars": 2299,
+      "starsLabel": "2,299",
+      "citations": 57,
+      "citationsLabel": "57",
+      "reproductions": 203,
+      "reproductionsLabel": "203",
       "enduranceScore": 91,
       "breakdown": {
         "reproducibility": 92,
@@ -151,7 +188,7 @@ export const CURATED_WORKS = [
     "imageCaption": "Fig. 3.1 — SAM 3D Objects single-image 3D scene and object reconstruction (facebookresearch/sam-3d-objects).",
     "tagline": "[Brief one-line summary to be added]",
     "links": {
-      "paper": "https://github.com/facebookresearch/sam-3d-objects",
+      "paper": "https://arxiv.org/abs/2511.16624",
       "code": "https://github.com/facebookresearch/sam-3d-objects",
       "website": "https://github.com/facebookresearch/sam-3d-body"
     },
@@ -162,12 +199,12 @@ export const CURATED_WORKS = [
       "Cross-Domain Utility"
     ],
     "metrics": {
-      "stars": 7700,
-      "starsLabel": "7.7k",
-      "citations": 165,
-      "citationsLabel": "165+",
-      "reproductions": 95,
-      "reproductionsLabel": "95+",
+      "stars": 11630,
+      "starsLabel": "11,630",
+      "citations": 539,
+      "citationsLabel": "539",
+      "reproductions": 1377,
+      "reproductionsLabel": "1,377",
       "enduranceScore": 95,
       "breakdown": {
         "reproducibility": 94,
@@ -204,7 +241,7 @@ export const CURATED_WORKS = [
     "imageCaption": "Fig. 4.1 — SO-ARM100 Leader & Follower 3D-printed open-source arms (TheRobotStudio/SO-ARM100).",
     "tagline": "[Brief one-line summary to be added]",
     "links": {
-      "paper": "https://github.com/huggingface/lerobot",
+      "paper": "https://arxiv.org/abs/2602.22818",
       "code": "https://github.com/huggingface/lerobot",
       "website": "https://huggingface.co/lerobot"
     },
@@ -215,12 +252,12 @@ export const CURATED_WORKS = [
       "Global Community PRs"
     ],
     "metrics": {
-      "stars": 14500,
-      "starsLabel": "14.5k+",
-      "citations": 290,
-      "citationsLabel": "290+",
-      "reproductions": 400,
-      "reproductionsLabel": "400+",
+      "stars": 29316,
+      "starsLabel": "29,316",
+      "citations": 180,
+      "citationsLabel": "180",
+      "reproductions": 6213,
+      "reproductionsLabel": "6,213",
       "enduranceScore": 98,
       "breakdown": {
         "reproducibility": 98,
