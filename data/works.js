@@ -157,9 +157,46 @@ export const CURATED_WORKS = [
         "longevityPotential": 92
       }
     },
-    "whyItEndures": "",
+    "whyItEndures": "SuperMimic (Best Paper Award, Conference on Robot Learning 2026) is a novel approach to humanoid whole-body control and retargetting. Previously, training a whole-body controller",
     "benchmarkContrast": "",
-    "communityVoices": [],
+    "communityVoices": [
+      {
+        "author": "Qiayuan Liao",
+        "handle": "@qiayuanliao",
+        "url": "https://x.com/qiayuanliao/status/2120740445923823846",
+        "quote": "SuperMimic has won the CORL’s best paper award. Thanks for everyone’s support! https://t.co/0KK9n6Tr5w"
+      },
+      {
+        "author": "Berkeley AI Research",
+        "handle": "@berkeley_ai",
+        "url": "https://x.com/berkeley_ai/status/2121011370929909886",
+        "quote": "Congratulations to BAIR Researchers fromRoberto Horowitz, @pabbeel and @KoushilSreenath labs whose paper \"SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model,\" was awarded the Best Conference Paper at @corl_conf yesterday in Austin!  #CoRL2026…"
+      },
+      {
+        "author": "Ziming Liu",
+        "handle": "@ZimingLiu11",
+        "url": "https://x.com/ZimingLiu11/status/2126339609324109845",
+        "quote": "Announcing SuperMimic Speedrun 🚀🚀🚀We @MetaCircle_AI achieve 7x speedup (3 hours to 26.6 minutes) by simply changing SuperMimic's architecture. The \"GPT\" for world models isn't there yet. Let's make it happen faster!"
+      },
+      {
+        "author": "Frank Dellaert",
+        "handle": "@fdellaert",
+        "url": "https://x.com/fdellaert/status/2118917717075869802",
+        "quote": "Everyone wants a SuperMimic!"
+      },
+      {
+        "author": "Bo Dai",
+        "handle": "@daibond_alpha",
+        "url": "https://x.com/daibond_alpha/status/2119977836002058462",
+        "quote": "SuperMimic trains a humanoid tracker in 3 hours on a single GPU, surpassing a SoTA baseline trained for 7 days on 128 GPUs.What's the secret? Together with @fei_yang_wu, we dug in.Spoiler: it's differentiable planning with stable and effective gradients. 🧵 (1/5)Blog:…"
+      },
+      {
+        "author": "Gorden Sun",
+        "handle": "@Gorden_Sun",
+        "url": "https://x.com/Gorden_Sun/status/2120709296904458727",
+        "quote": "宇树狂喜SuperMimic：用单个可微世界模型（Differentiable World Model）来做人形机器人全身动作训练…"
+      }
+    ],
     "derivatives": [
       {
         "name": "lucidrains/supermimic-pytorch",
@@ -216,7 +253,44 @@ export const CURATED_WORKS = [
     },
     "whyItEndures": "",
     "benchmarkContrast": "",
-    "communityVoices": [],
+    "communityVoices": [
+      {
+        "author": "AI at Meta",
+        "handle": "@AIatMeta",
+        "url": "https://x.com/AIatMeta/status/2001429429898407977",
+        "quote": "We’re hosting a Reddit AMA with the researchers behind SAM 3 + SAM 3D + SAM Audio. Join us tomorrow at 2pm PT."
+      },
+      {
+        "author": "ComfyUI",
+        "handle": "@ComfyUI",
+        "url": "https://x.com/ComfyUI/status/2094457017620693232",
+        "quote": "SAM 3D Body is open-source, so it can be run locally or on Comfy Cloud.Extract motion from a recording → bring it into Blender → control the camera → use the result with Seedance 2.5More control over body motion and camera movement.To try this workflows, links below 👇"
+      },
+      {
+        "author": "DEXTUNE",
+        "handle": "@dextune",
+        "url": "https://x.com/dextune/status/2125590328983912518",
+        "quote": "SAM 3D ObjectsReconstruct object shape, texture, and layout from a single imageDeveloped by Meta Superintelligence Labs, SAM 3D Objects reconstructs full 3D objects, including their pose.It handles small objects, occlusions, unusual poses, and cluttered scenes.Code, model…"
+      },
+      {
+        "author": "-Zho-",
+        "handle": "@ZHO_ZHO_ZHO",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1991423815642149016",
+        "quote": "有了 SAM 3D + Nano Banana，就可以非常方便的实现指定人物的任意视角和动作了！！！1）将需要的动作用 SAM 3D 批量还原为 3D 人偶2）找好姿势和角度，截图3）把姿势图作为参考交给 Nano Banana +特定人物生成未来把 SAM 3D 整合到我自己的 BananaPod（AI 画板）里就方便用了！！！"
+      },
+      {
+        "author": "Mickmumpitz",
+        "handle": "@mickmumpitz",
+        "url": "https://x.com/mickmumpitz/status/2100976491496358121",
+        "quote": "Changing the camera with MiniMax H3 and SAM 3D Body while keeping the environment consistent. If I'd known I'd get it working this fast, I would have said something smart...  More examples below!"
+      },
+      {
+        "author": "Maki@Sunwood AI Labs.",
+        "handle": "@hAru_mAki_ch",
+        "url": "https://x.com/hAru_mAki_ch/status/1992469006083875177",
+        "quote": "【NotebookLM】スライド✖葛飾北斎プロンプトもエグイインフォグラフィックと同じプロンプトから葛飾北斎が描いた浮世絵スタイルで「SAM 3D: 3Dfy Anything in Images」の論文のスライドを作成めちゃ見やすいぞ！ーーー📒プロンプトーーー…"
+      }
+    ],
     "derivatives": [
       {
         "name": "facebookresearch/sam-3d-objects",
@@ -269,7 +343,44 @@ export const CURATED_WORKS = [
     },
     "whyItEndures": "",
     "benchmarkContrast": "",
-    "communityVoices": [],
+    "communityVoices": [
+      {
+        "author": "Ben Zhang",
+        "handle": "@un1c0rnioz",
+        "url": "https://x.com/un1c0rnioz/status/1946128982262579460",
+        "quote": "Implemented @physical_int’s Real‑Time Chunking (RTC) on @huggingface’s SmolVLA in the @LeRobotHF repo! It noticeably reduces jerky motion compared with basic merge strategies during async inference!🧵1/"
+      },
+      {
+        "author": "Jack Vial",
+        "handle": "@jackvial89",
+        "url": "https://x.com/jackvial89/status/1944464217144483913",
+        "quote": "The self driving screwdriver and new friend working together in harmony 🎶 There’s some real magnetism between these two!Currently this is just teleportion while I test and configure the bimanual hardware setup.@LeRobotHF is the core library powering these robots.…"
+      },
+      {
+        "author": "Francesco Capuano @NeurIPS🇫🇷",
+        "handle": "@_fracapuano",
+        "url": "https://x.com/_fracapuano/status/1920183316335956053",
+        "quote": "So you want your robot to be super-adaptive, fast and never laggy, right?✨boooring🥱Truth is you want to mess around with it, or at least that's @RemiCadene and us at @LeRobotHF by @huggingface How we improved runtime performance for *the same neural network*: a thread 🧵"
+      },
+      {
+        "author": "masato_ka",
+        "handle": "@masato_ka",
+        "url": "https://x.com/masato_ka/status/1917008936584286421",
+        "quote": "ActionChunkingTransformerで動いた。とりあえず絶対に円にブロックを置きたい強い意志は感じた。初見プレイの雑データセットでL4で2時間学習でこの仕上がり。ACT強いな。 #Lerobot #SO100 #ACT"
+      },
+      {
+        "author": "Remi Cadene",
+        "handle": "@RemiCadene",
+        "url": "https://x.com/RemiCadene/status/1841081581093732723",
+        "quote": "Meet the game-changer: SO-100 🦾Crafted by @therobotstudio and @huggingface 🤗At 1/3 the cost and 2x the capabilities of our previous arms, it's the most accessible, high-performance robotic arm for $115. Easiest DIY at home!1/🧵 Link and details in thread 👇"
+      },
+      {
+        "author": "clem 🤗",
+        "handle": "@ClementDelangue",
+        "url": "https://x.com/ClementDelangue/status/1953836962563207644",
+        "quote": "So excited to announce that @huggingface @LeRobotHF can now be installed with a simple pip install and just crossed 15,000 @github stars!It's already integrated into hundreds of robots, ranging from simple hand grippers like the SO-100/101 all the way to some of the most…"
+      }
+    ],
     "derivatives": [
       {
         "name": "SO-100 / SO-101 Arms",
