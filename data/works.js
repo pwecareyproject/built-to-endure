@@ -28,7 +28,7 @@ export const CURATED_WORKS = [
     "id": "opentac",
     "plate": "PLATE 01",
     "title": "OpenTac",
-    "subtitle": "OpenTac is an  open ecosystem for customizable, scalable, and transferable 3D tactile sensing. (Proudly a JHU paper)",
+    "subtitle": "Making 3D tactile sensing  customizable, scalable, and transferable. (Proudly a JHU paper)",
     "year": 2026,
     "venue": "arXiv / Open Hardware Ecosystem",
     "institution": "OpenTac Contributors",
@@ -157,7 +157,7 @@ export const CURATED_WORKS = [
         "longevityPotential": 92
       }
     },
-    "whyItEndures": "SuperMimic (Best Paper Award, Conference on Robot Learning 2026) is a novel approach to humanoid whole-body control and retargetting. Previously, training a whole-body controller",
+    "whyItEndures": "SuperMimic (Best Paper Award, Conference on Robot Learning 2026) is a novel approach to humanoid whole-body control and retargetting. Previously, training a whole-body controller for a humanoid took days on multiple GPUs. SuperMimic reduces training GPU hours by >1000x by making the learning process differentiable through a learned world model that acts as a proxy for physics simulator. SuperMimic was an instant hit when it came out on October 10, 2026. A funny annecdote (and testament to its success) was that even though the code for SuperMimic was released by the authors in November, the community was so eager to see it work on their humanoid setups that there had already been hundreds of public repositories of working SuperMimic code circulating before then.",
     "benchmarkContrast": "",
     "communityVoices": [
       {
@@ -251,7 +251,7 @@ export const CURATED_WORKS = [
         "longevityPotential": 96
       }
     },
-    "whyItEndures": "",
+    "whyItEndures": "Previously, reconstructing object meshes and location in the frame from just one monocular image was incredibly difficult and required complex and expensive hardware/software. SAM 3D is one large learned network that takes as input a single camera capture of a scene, plus the mask of the object whose mesh in the scene we want to obtain, and outputs a simulator-ready mesh along with its spatial transformation relative to the camera. This is a game changer for research in animation, real2sim, and many many other tangential fields where it previously took enormous people power and hours to convert simple real world objects into meshes. SAM 3D also comes from an incredible lineage of Meta FAIR research projects on promptable 2D segmentation (Segment-Anything-Model).",
     "benchmarkContrast": "",
     "communityVoices": [
       {
@@ -335,7 +335,7 @@ export const CURATED_WORKS = [
         "longevityPotential": 99
       }
     },
-    "whyItEndures": "",
+    "whyItEndures": "LeRobot is a cheap and open-source",
     "benchmarkContrast": "",
     "communityVoices": [
       {
