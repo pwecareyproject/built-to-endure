@@ -335,7 +335,7 @@ export const CURATED_WORKS = [
         "longevityPotential": 99
       }
     },
-    "whyItEndures": "LeRobot is a cheap and open-source",
+    "whyItEndures": "LeRobot is a cheap and open-source robotics platform that can be acquired by anyone who is interested in starting robotics research.  LeRobot comprises of 3D printed linkages and off-the-shelve servo motors available for anyone to purchase, and it has become the staple of robot learning courses (such as Prof. Krishna Murthy's Hands-on Robot Learning at JHU), hobbyist projects, and even some research projects (where it might serve as an initialization platform). LeRobot's other successful trait as an open research project, which is less discussed in the manifesto, is building community. Even though LeRobot was certainly not the first publicly available open-source robot learning stack, it was able to build a large following thanks to targeted media campaign from its creator Huggingface, which snowballed into a constantly evolving codebase that kept the project fueling.",
     "benchmarkContrast": "",
     "communityVoices": [
       {
